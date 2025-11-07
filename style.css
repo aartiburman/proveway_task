@@ -1,0 +1,252 @@
+body {
+  background: #fff;
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.mb11{
+    margin-bottom: -11px;
+
+}
+.bogo-container {
+  width: 340px;
+  border: 1px solid #f2f2f2;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+/* Center heading with horizontal lines */
+.bogo-heading {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+  margin: 10px 0 25px;
+}
+
+.bogo-heading::before,
+.bogo-heading::after {
+  content: "";
+  flex: 1;
+  border-bottom: 1px solid #ccc;
+  margin: 0 10px;
+}
+
+.bogo-heading span {
+  font-size: 20px;
+  font-weight: 600;
+  color: #ff5c8a;
+}
+
+/* Card design */
+.bogo-card {
+  display: block;
+  border: 2px solid #f3f3f3;
+  margin-bottom: 15px;
+  padding: 15px;
+  position: relative;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.bogo-card.active {
+  border-color: #ff5c8a;
+  background: #fff5f8;
+}
+
+.bogo-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.bogo-content input[type="radio"] {
+  accent-color: #E91E63;
+  margin-right: 10px;
+  transform: scale(1.2);
+}
+
+.off {
+  background: #ff5c8a;
+  color: #fff;
+  font-size: 12px;
+  padding: 2px 6px;
+}
+
+.price {
+  font-weight: 600;
+  color: #333;
+}
+
+.strike {
+  text-decoration: line-through;
+  color: #aaa;
+  font-size: 12px;
+}
+
+.popular {
+ position: absolute;
+    top: -10px;
+    right: 7px;
+    background: #ff5c8a;
+    color: #fff;
+    font-size: 11px;
+    padding: 6px 11px;
+    border-radius: 4px;
+    text-transform: uppercase;
+}
+
+
+.popular::after {
+    content: "";
+    position: absolute;
+    right: -8px;
+    top: 0;
+    width: 0;
+    height: 0;
+    border-top: 8px solid transparent;
+    border-bottom: -44px solid transparent;
+    border-left: 10px solid #d50d2a;
+}
+
+
+.popular::before {
+      content: "";
+    position: absolute;
+    left: -8px;
+    top: 25%;
+    transform: translateY(-50%);
+    width: 0;
+    height: 0;
+    border-top: 9px solid transparent;
+    border-bottom: 1px solid transparent;
+    border-right: 10px solid #d50d2a;
+}
+
+
+
+.selectors {
+ margin-left: 37px;
+font-family: Arial, sans-serif;
+display: inline-block;
+}
+
+.header-row {
+  display: grid;
+  grid-template-columns: 70px 120px 120px;
+  font-weight: 600;
+  font-size: 10px;
+  margin-bottom: 6px;
+}
+
+
+.header-row .span-2  {
+  margin-left: 10px;
+}
+.header-row .span-3  {
+  margin-left: 10px;
+}
+
+.select-group {
+  display: grid;
+  grid-template-columns: 70px 120px 120px;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.select-group label {
+  font-size: 10px;
+  font-weight: 500;
+}
+
+.select-group select {
+  padding: 4px 6px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+  background: white;
+  cursor: pointer;
+}
+
+.select-group select:focus {
+  border-color: #ff6f84;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(255,111,132,0.2);
+}
+
+
+.select-group {
+  display: flex;
+  gap: 8px;
+  margin: 5px 0;
+}
+
+select {
+  padding: 5px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+.footer {
+  display: flex;
+  justify-content: space-between; /* left & right content opposite side */
+  align-items: center;
+  background: #fff;
+  padding: 10px 15px;
+  border-top: 1px solid #ddd;
+  flex-wrap: wrap; /* for small screen responsiveness */
+  gap: 10px;
+  position: relative;
+}
+
+.left-div .total {
+  font-size: 16px;
+  font-weight: 500;
+  color: #333;
+}
+
+.right-div .delivery {
+  font-size: 14px;
+  color: #ff5c8a; /* green tone for Free Delivery */
+  font-weight: 500;
+}
+
+.cart-btn {
+  background-color: #ff5c8a;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 16px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.cart-btn:hover {
+  background-color: #e14a76;
+}
+
+
+.cart-btn {
+  background: #ff5c8a;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  margin-top: 10px;
+  cursor: pointer;
+  font-size: 15px;
+  width: 100%;
+}
+
+.powered {
+  font-size: 11px;
+  text-align: right;
+  color: #999;
+  margin-top: 8px;
+  font-style: italic;
+}
