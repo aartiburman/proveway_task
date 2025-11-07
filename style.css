@@ -130,10 +130,19 @@ body {
 
 
 .selectors {
- margin-left: 37px;
-font-family: Arial, sans-serif;
-display: inline-block;
+  display: none;
+   margin-left: 37px;
+  margin-top: 10px;
+  border-top: 1px solid #eee;
+  padding-top: 10px;
 }
+
+.bogo-card.active {
+  border: 2px solid #ff5c8a;
+  background: #fff5f8;
+}
+
+
 
 .header-row {
   display: grid;
